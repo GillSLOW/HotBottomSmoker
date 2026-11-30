@@ -2,7 +2,7 @@
 
 *Support*
 
-Hot Bottom Smoker monitors and controls Pit Boss pellet smokers over Bluetooth: cabinet and meat-probe temperatures, a graph of the whole cook, probe alarms, set temperature, Smoke mode and shutdown, with alerts on your lock screen.
+Hot Bottom Smoker monitors and controls Pit Boss pellet smokers and grills over Bluetooth: cabinet and meat-probe temperatures, a graph of the whole cook, probe alarms, set temperature, Smoke mode and shutdown, with alerts on your lock screen.
 
 ## Getting connected
 
@@ -18,7 +18,7 @@ No smoker handy? Use **Try the demo** on the connect screen to see the app with 
 
 **Can I watch it away from home?** Not on iPhone. The app connects by Bluetooth only.
 
-**Which smokers work?** Pit Boss vertical pellet smokers with Bluetooth (tested on the PBV4NX). Other Pit Boss Bluetooth models may work.
+**Which smokers work?** Pit Boss vertical pellet smokers and pellet grills with Bluetooth. Tested on the PBV4NX vertical and the PB1285KC grill; other Pit Boss Bluetooth models are picked in Settings → Smoker model.
 
 ## Contact
 
