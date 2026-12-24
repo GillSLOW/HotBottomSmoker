@@ -1,1 +1,1 @@
-build-127 (2026-12-24) - custom PBC firmware features
+build-130 (2026-12-24) - finds the smoker by name before connecting (fast reconnect after power cycle)
