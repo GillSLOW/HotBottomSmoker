@@ -8,6 +8,10 @@ An Android app for monitoring and controlling **Pit Boss pellet smokers**: the P
 
 Older versions are on the [Releases page](https://github.com/GillSLOW/HotBottomSmoker/releases). If the link above doesn't work, use this direct link: [HotBottomSmoker.apk](https://github.com/GillSLOW/HotBottomSmoker/raw/main/apk/HotBottomSmoker.apk)
 
+> **Installed before Dec 29, 2026?** The app got a new ID for the Play Store, so this version installs as a
+> **second** Hot Bottom Smoker instead of updating the old one. Install the new one, then uninstall the old one
+> (long-press its icon → App info → Uninstall). The old one's cook history and settings don't carry over.
+
 ## Installing (Android only)
 
 1. Open the download link above **on your Android phone**.
